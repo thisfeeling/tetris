@@ -71,31 +71,6 @@ Contributions are welcome! If you’d like to contribute:
 This repository doesn’t include a license file yet. If you want to contribute a license to the project, consider MIT if you prefer a permissive license.
 
 ---
-
-Happy building! If you’d like help designing the Tetris logic or Canvas rendering, feel free to open an issue and I’ll assist.
-# Tetris (Vite Starter)
-
-A simple Vite + JavaScript starter-inspired project that currently acts as a scaffold for a Tetris game.
-
-This repository contains a Vite project (ES Module) with a small example app. It is intended as a lightweight starting point for building a Tetris game using modern tooling.
-
-## Quick start
-
-1. Install or update pnpm (recommended, v10.x+):
-
-```bash
-npm install -g pnpm@latest-10
-```
-
-2. Install dependencies:
-
-```bash
-pnpm install
-```
-
-3. Run the local development server:
-
-```bash
 pnpm run dev
 ```
 
