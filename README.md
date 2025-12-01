@@ -71,8 +71,3 @@ Contributions are welcome! If you’d like to contribute:
 This repository doesn’t include a license file yet. If you want to contribute a license to the project, consider MIT if you prefer a permissive license.
 
 ---
-pnpm run dev
-```
-
----
-Good luck!
